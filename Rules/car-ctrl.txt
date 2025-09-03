@@ -1,0 +1,147 @@
+# P1
+sp {car-ctrl*propose*init
+   (state <s> ^superstate nil
+             -^name)
+-->
+   (<s> ^operator <o> + =)
+   (<o> ^name init)
+}
+
+# P0
+sp {car-ctrl*apply*init
+   (state <s> ^superstate nil
+              ^operator <o>)
+   (<o> ^name init)
+-->
+   (<s> ^name car-ctrl)
+   (<s> ^car <car>)
+   (<s> ^road <road>)
+#    (<car> ^left blocked)
+#    (<car> ^mid clear)
+#    (<car> ^right blocked)
+#    (<car> ^near-left blocked)
+#    (<car> ^near-mid clear)
+#    (<car> ^near-right blocked)
+#    (<road> ^direction mid)
+}
+
+# P2
+sp {car-ctrl*propose*turn-left-obstacle
+   (state <s> ^name car-ctrl
+              ^car <car>)
+   (<car> ^near-left clear)
+   (<car> ^right blocked)
+-->
+   (<s> ^operator <o> + =)
+   (<o> ^name turn-left-obstacle)
+   (<o> ^direction left)
+}
+
+# P3
+sp {car-ctrl*propose*turn-left-road
+   (state <s> ^name car-ctrl
+              ^road <road>
+              ^car <car>)
+   (<car> ^near-left clear)
+   (<road> ^direction left)
+-->
+   (<s> ^operator <o> + =)
+   (<o> ^name turn-left-road)
+   (<o> ^direction left)
+}
+
+# P4
+sp {car-ctrl*propose*turn-right-obstacle
+   (state <s> ^name car-ctrl
+              ^car <car>)
+   (<car> ^near-right clear)
+   (<car> ^left blocked)
+-->
+   (<s> ^operator <o> + =)
+   (<o> ^name turn-right-obstacle)
+   (<o> ^direction right)
+}
+
+# P5
+sp {car-ctrl*propose*turn-right-road
+   (state <s> ^name car-ctrl
+              ^road <road>
+              ^car <car>)
+   (<car> ^near-right clear)
+   (<road> ^direction right)
+-->
+   (<s> ^operator <o> + =)
+   (<o> ^name turn-right-road)
+   (<o> ^direction right)
+}
+
+# P6
+sp {car-ctrl*propose*forward
+   (state <s> ^name car-ctrl
+              ^car <car>
+              ^road <road>)
+   (<car> ^mid clear)
+   (<car> ^near-mid clear)
+   (<road> ^direction mid)
+-->
+   (<s> ^operator <o> + =)
+   (<o> ^name forward)
+   (<o> ^direction mid)
+}
+
+# # P7
+# sp {car-ctrl*avoid*run-into-obstacle-near-left
+#    (state <s> ^name car-ctrl
+#               ^car <car>
+#               ^operator <o> +)
+#    (<car> ^near-left blocked)
+#    (<o> ^direction left)
+# -->
+#    (<s> ^operator <o> -)
+# }
+
+# # P8
+# sp {car-ctrl*avoid*run-into-obstacle-near-right
+#    (state <s> ^name car-ctrl
+#               ^car <car>
+#               ^operator <o> +)
+#    (<car> ^near-right blocked)
+#    (<o> ^direction right)
+# -->
+#    (<s> ^operator <o> -)
+# }
+
+# # P9
+# sp {car-ctrl*avoid*run-into-obstacle-near-mid
+#    (state <s> ^name car-ctrl
+#               ^car <car>
+#               ^operator <o> +)
+#    (<car> ^near-mid blocked)
+#    (<o> ^direction mid)
+# -->
+#    (<s> ^operator <o> -)
+# }
+
+# P7
+sp {car-ctrl*apply*turn
+   (state <s> ^name car-ctrl
+              ^car <car>
+              ^road <road>
+              ^operator <o>)
+   (<car> ^left <l>
+          ^mid <m>
+          ^right <r>
+          ^near-left <nl>
+          ^near-mid <nm>
+          ^near-right <nr>)
+   (<road> ^direction <d>)
+   (<o> ^name {<n> <> init})
+-->
+   (<car> ^left <l> -)
+   (<car> ^mid <m> -)
+   (<car> ^right <r> -)
+   (<car> ^near-left <nl> -)
+   (<car> ^near-mid <nm> -)
+   (<car> ^near-right <nr> -)
+   (<road> ^direction <d> -)
+}

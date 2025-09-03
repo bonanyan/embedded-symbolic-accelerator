@@ -1,0 +1,28 @@
+# P1: <s>-1
+sp {generate*W4
+   (state <s> ^superstate nil)
+-->
+   (<s> ^att1 <w1>)
+}
+
+# P2: <s>-1, <ss>-2, <o>-3
+sp {propose*S2*O1
+   (state <s> ^superstate {<ss> <> nil})
+-->
+   (<s> ^operator <o> + =
+        ^att2 <w2>)
+   (<w2> ^att3 <w3>
+         ^att4 <w4>)
+   (<o> ^name S2*O1)
+}
+
+# P3: <s>-1, <ss>-2, <w2>-3, <o>-4, <w1>-5
+sp {apply*S2*O1
+   (state <s> ^superstate <ss>
+              ^att2 <w2>
+              ^operator <o>)
+   (<o> ^name S2*O1)
+   (<ss> ^att1 <w1>)
+-->
+   (<ss> ^att2 <w2>)
+}

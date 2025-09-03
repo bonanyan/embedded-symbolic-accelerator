@@ -1,0 +1,46 @@
+# P1
+sp {propose*init*loop
+   (state <s> ^superstate nil
+             -^name)
+-->
+   (<s> ^operator <o> +)
+   (<o> ^name init)
+}
+
+# P2
+sp {apply*init*loop
+   (state <s> ^operator <o>)
+   (<o> ^name init)
+-->
+   (<s> ^name loop
+        ^cnt  0)
+}
+
+# P3
+sp {propose*inc
+   (state <s> ^name loop
+              ^cnt  <c>)
+-->
+   (<s> ^operator <o> +)
+   (<o> ^name inc)
+}
+
+# P4
+sp {apply*inc
+   (state <s> ^name loop
+              ^operator <o>
+              ^cnt  <c>)
+   (<o> ^name inc)
+-->
+   (<s> ^cnt <c> -)
+   (<s> ^cnt (+ <c> 1))
+}
+
+# P5
+sp {halt
+   (state <s> ^name loop
+              ^cnt  10)
+-->
+   (write (crlf) |cnt reaches 10.|)
+   (halt)
+}

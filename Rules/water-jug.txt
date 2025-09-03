@@ -1,0 +1,263 @@
+# _all.soar
+# P1
+sp {elaborate*state*name
+   (state <s> ^superstate.operator.name <name>)
+-->
+   (<s> ^name <name>)
+}
+# P2
+sp {elaborate*state*top-state
+   (state <s> ^superstate.top-state <ts>)
+-->
+   (<s> ^top-state <ts>)
+}
+
+# empty.soar
+# P3: <s>-1, <j>-2, <v>-3, <c>-4
+sp {elaborations*elaborate*empty
+   (state <s> ^name water-jug
+              ^jug <j>)
+   (<j> ^volume <v>
+        ^contents <c>)
+-->
+   (<j> ^empty (- <v> <c>))
+}
+
+# monitor.soar
+# P4
+sp {water-jug*monitor*state
+   (state <s> ^name water-jug
+              ^jug <i> <j>)
+   (<i> ^volume 3 ^contents <icon>)
+   (<j> ^volume 5 ^contents <jcon>)
+-->
+   (write (crlf) | 3:| <icon> | 5:| <jcon> )
+}
+# P5
+sp {water-jug*monitor*operator-application*empty
+   (state <s> ^name water-jug
+              ^operator <o>)
+   (<o> ^name empty
+        ^empty-jug.volume <volume>)
+-->
+   (write | EMPTY(| <volume> |)|)
+}
+# P6
+sp {water-jug*monitor*operator-application*fill
+   (state <s> ^name water-jug
+              ^operator <o>)
+   (<o> ^name fill
+        ^fill-jug.volume <volume>)
+-->
+   (write | FILL(| <volume> |)|)
+}
+# P7
+sp {water-jug*monitor*operator-application*pour
+   (state <s> ^name water-jug
+              ^operator <o>)
+   (<o> ^name pour
+        ^empty-jug <i>
+        ^fill-jug <j>)
+   (<i> ^volume <ivol> ^contents <icon>)
+   (<j> ^volume <jvol> ^contents <jcon>)
+-->
+   (write | POUR(| <ivol> |:| <icon> |,| <jvol> |:| <jcon> |)|)
+}
+# P8
+sp {water-jug*detect*goal*achieved
+   (state <s> ^name water-jug
+              ^desired.jug <dj>
+              ^jug <j>)
+   (<dj> ^volume <v> ^contents <c>)
+   (<j> ^volume <v> ^contents <c>)
+-->
+   (write (crlf) |The problem has been solved.|)
+   (halt)
+}
+
+# top-state.soar
+# P9
+sp {elaborate*top-state*top-state
+   (state <s> ^superstate nil)
+-->
+   (<s> ^top-state <s>)
+}
+
+# empty.soar
+# P10: <s>-1, <j>-2, <c>-3, <op>-4
+sp {water-jug*propose*empty
+   (state <s> ^name water-jug
+              ^jug <j>)
+   (<j> ^contents > 0)
+-->
+   (<s> ^operator <op> + =)
+   (<op> ^name empty
+         ^empty-jug <j>)
+}
+# P11: <s>-1, <op>-2, <j>-3, <volume>-4, <contents>-5
+sp {water-jug*apply*empty
+   (state <s> ^name water-jug
+              ^operator <op>
+              ^jug <j>)
+   (<op> ^name empty
+         ^empty-jug <j>)
+   (<j> ^volume <volume>
+        ^contents <contents>)
+-->
+   (<j> ^contents 0)
+   (<j> ^contents <contents> -)
+}
+
+# fill.soar
+# P12: <s>-1, <j>-2, <e>-3, <op>-4
+sp {water-jug*propose*fill
+   (state <s> ^name water-jug
+              ^jug <j>)
+   (<j> ^empty > 0)
+-->
+   (<s> ^operator <op> + =)
+   (<op> ^name fill
+         ^fill-jug <j>)
+}
+# P13: <s>-1, <op>-2, <j>-3, <volume>-4, <contents>-5
+sp {water-jug*apply*fill
+   (state <s> ^name water-jug
+              ^operator <op>
+              ^jug <j>)
+   (<op> ^name fill
+         ^fill-jug <j>)
+   (<j> ^volume <volume>
+        ^contents <contents>)
+-->
+   (<j> ^contents <volume>)
+   (<j> ^contents <contents> -)
+}
+
+# initialize-water-jug.soar
+# P14: <s>-1, <n>-2, <o>-3
+sp {propose*initialize-water-jug
+   (state <s> ^superstate nil
+             -^name)
+-->
+   (<s> ^operator <o> +)
+   (<o> ^name initialize-water-jug)
+}
+# P15 <s>-1, <op>-2
+sp {apply*initialize-water-jug
+   (state <s> ^operator.name initialize-water-jug)
+-->
+   (<s> ^name water-jug
+        ^jug <j1>
+        ^jug <j2>
+        ^desired <d>)
+   (<d> ^jug <k>)
+   (<j1> ^volume 5
+         ^contents 0)
+   (<j2> ^volume 3
+         ^contents 0)
+   (<k> ^volume 3
+        ^contents 1)
+}
+
+# pour.soar
+# P16: <s>-1, <i>-2, <j>-3, <i_con>-4, <j_emp>-5, <op>-6
+sp {water-jug*propose*pour
+   (state <s> ^name water-jug
+              ^jug <i>
+              ^jug {<j> <> <i>})
+   (<i> ^contents > 0)  # there is water in jug_i
+   (<j> ^empty > 0)     # there is space in jug_j
+-->
+   (<s> ^operator <op> + =)
+   (<op> ^name pour
+         ^empty-jug <i>
+         ^fill-jug <j>)
+}
+# to reduce condition number in P17 and P18
+sp {water-jug*apply*pour*test-operator
+   :i-support
+   (state <s> ^name water-jug
+              ^operator <op>)
+   (<op> ^name pour)
+-->
+   (<s> ^water-jug*pour*operator <op>)
+}
+# P17: <s>-1, <op>-2, <i>-3, <j>-4, <j_volume>-5, <j_contents>-6, <j_empty>-7, <i_volume>-8, <i_contents>-9
+sp {water-jug*apply*pour*will-empty-empty-jug
+   :o-support
+   (state <s> ^water-jug*pour*operator <op>)
+   (<op> ^empty-jug <i>
+         ^fill-jug <j>)
+   (<j> ^volume <j_volume>
+        ^contents <j_contents>
+        ^empty <j_empty>)
+   (<i> ^volume <i_volume>
+        ^contents {<i_contents> <= <j_empty>})
+-->
+   (<i> ^contents 0)
+   (<i> ^contents <i_contents> -)
+   (<j> ^contents (+ <j_contents> <i_contents>))
+   (<j> ^contents <j_contents> -)
+}
+# sp {water-jug*apply*pour*will-empty-empty-jug
+#    (state <s> ^name water-jug
+#               ^operator <op>)
+#    (<op> ^name pour
+#          ^empty-jug <i>
+#          ^fill-jug <j>)
+#    (<j> ^volume <j_volume>
+#         ^contents <j_contents>
+#         ^empty <j_empty>)
+#    (<i> ^volume <i_volume>
+#         ^contents {<i_contents> <= <j_empty>})
+# -->
+#    (<i> ^contents 0)
+#    (<i> ^contents <i_contents> -)
+#    (<j> ^contents (+ <j_contents> <i_contents>))
+#    (<j> ^contents <j_contents> -)
+# }
+# P18: <s>-1, <op>-2, <i>-3, <j>-4, <j_volume>-5, <j_contents>-6, <j_empty>-7, <i_volume>-8, <i_contents>-9
+sp {water-jug*apply*pour*will-not-empty-empty-jug
+   :o-support
+   (state <s> ^water-jug*pour*operator <op>)
+   (<op> ^empty-jug <i>
+         ^fill-jug <j>)
+   (<j> ^volume <j_volume>
+        ^contents <j_contents>
+        ^empty <j_empty>)
+   (<i> ^volume <i_volume>
+        ^contents {<i_contents> > <j_empty>})
+-->
+   (<i> ^contents (- <i_contents> <j_empty>))
+   (<i> ^contents <i_contents> -)
+   (<j> ^contents <j_volume>)
+   (<j> ^contents <j_contents> -)
+}
+# sp {water-jug*apply*pour*will-not-empty-empty-jug
+#    (state <s> ^name water-jug
+#               ^operator <op>)
+#    (<op> ^name pour
+#          ^empty-jug <i>
+#          ^fill-jug <j>)
+#    (<j> ^volume <j_volume>
+#         ^contents <j_contents>
+#         ^empty <j_empty>)
+#    (<i> ^volume <i_volume>
+#         ^contents {<i_contents> > <j_empty>})
+# -->
+#    (<i> ^contents (- <i_contents> <j_empty>))
+#    (<i> ^contents <i_contents> -)
+#    (<j> ^contents <j_volume>)
+#    (<j> ^contents <j_contents> -)
+# }
+
+# P19: <s>-1, <n>-2, <o>-3
+sp {depropose*initialize-water-jug
+   (state <s> ^superstate nil
+              ^name <n>
+              ^operator <o>)
+   (<o> ^name initialize-water-jug)
+-->
+   (<s> ^operator <o> -)
+   (<o> ^name initialize-water-jug -)
+}

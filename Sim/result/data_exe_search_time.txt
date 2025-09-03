@@ -1,0 +1,308 @@
+STATE_NAME: water-jug
+
+Soar Cycle Count:          1
+rete_net_total_execute_clk_cnt:          0	         0	         0	         0	         0	         0	         0	         0	         0	         0	         0	         0	         0	         0	         0	         0	
+bnode_search_clk_cnt:          0	         0	         0	         0	         0	         0	         0	         0	         0	         0	         0	         0	         0	         0	         0	         0	
+bnode_work_clk_cnt:          0	         0	         0	         0	         0	         0	         0	         0	         0	         0	         0	         0	         0	         0	         0	         0	
+rule_fire_retract_cnt:          0	         0	         0	         0	         0	         0	         0	         0	         0	         0	         0	         0	         0	         0	         0	         0	
+
+Soar Cycle Count:          2
+rete_net_total_execute_clk_cnt:          0	      1105	       521	       892	       763	      1192	       513	       591	      1038	      1411	      1411	         0	         0	         0	         0	         0	
+bnode_search_clk_cnt:          0	       320	       192	        64	       192	        64	        64	        64	       320	        64	        64	         0	         0	         0	         0	         0	
+bnode_work_clk_cnt:          0	      1024	       511	       867	       587	      1159	       439	       275	      1021	      1378	      1378	         0	         0	         0	         0	         0	
+rule_fire_retract_cnt:          0	        61	         0	         0	       164	         0	        62	       306	         0	         0	         0	         0	         0	         0	         0	         0	
+
+Soar Cycle Count:          3
+rete_net_total_execute_clk_cnt:          0	      1304	       678	      1618	       891	      2258	       738	       734	      1362	      2411	      2411	         0	         0	         0	         0	         0	
+bnode_search_clk_cnt:          0	       320	       192	       256	       192	       512	        64	       128	       384	       128	       128	         0	         0	         0	         0	         0	
+bnode_work_clk_cnt:          0	      1164	       587	      1577	       651	      2144	       658	       413	      1233	      2350	      2350	         0	         0	         0	         0	         0	
+rule_fire_retract_cnt:          0	       115	        79	         0	       225	        63	        62	       306	       107	         0	         0	         0	         0	         0	         0	         0	
+
+Soar Cycle Count:          4
+rete_net_total_execute_clk_cnt:          0	      1776	      1241	      3097	      1403	      3587	      1413	      1075	      2727	      5155	      5291	         0	         0	         0	         0	         0	
+bnode_search_clk_cnt:          0	       320	       192	       448	       192	       704	        64	       192	       512	       640	       640	         0	         0	         0	         0	         0	
+bnode_work_clk_cnt:          0	      1441	       800	      3010	       791	      3431	      1315	       740	      1728	      5020	      5021	         0	         0	         0	         0	         0	
+rule_fire_retract_cnt:          0	       300	       422	         0	       592	        63	        62	       306	       965	         0	       135	         0	         0	         0	         0	         0	
+
+Soar Cycle Count:          5
+rete_net_total_execute_clk_cnt:          0	      1977	      1504	      4078	      1579	      4794	      1713	      1350	      3143	      6326	      6462	         0	         0	         0	         0	         0	
+bnode_search_clk_cnt:          0	       320	       192	       640	       192	      1152	        64	       256	       576	       704	       704	         0	         0	         0	         0	         0	
+bnode_work_clk_cnt:          0	      1581	       940	      3962	       855	      4532	      1607	      1004	      2004	      6151	      6152	         0	         0	         0	         0	         0	
+rule_fire_retract_cnt:          0	       356	       540	         0	       701	       144	        62	       306	      1097	         0	       135	         0	         0	         0	         0	         0	
+
+Soar Cycle Count:          6
+rete_net_total_execute_clk_cnt:          0	      2164	      1620	      5140	      1730	      5520	      1938	      1493	      3404	      7326	      7462	         0	         0	         0	         0	         0	
+bnode_search_clk_cnt:          0	       320	       192	      1088	       192	      1344	        64	       320	       576	       768	       768	         0	         0	         0	         0	         0	
+bnode_work_clk_cnt:          0	      1718	      1004	      4947	       928	      5242	      1826	      1142	      2144	      7123	      7124	         0	         0	         0	         0	         0	
+rule_fire_retract_cnt:          0	       401	       589	        59	       777	       144	        62	       306	      1213	         0	       135	         0	         0	         0	         0	         0	
+
+Soar Cycle Count:          7
+rete_net_total_execute_clk_cnt:          0	      2636	      2183	      6619	      2242	      6849	      2613	      1834	      4770	     10070	     10342	         0	         0	         0	         0	         0	
+bnode_search_clk_cnt:          0	       320	       192	      1280	       192	      1536	        64	       384	       704	      1280	      1280	         0	         0	         0	         0	         0	
+bnode_work_clk_cnt:          0	      1995	      1217	      6380	      1068	      6529	      2483	      1469	      2639	      9793	      9795	         0	         0	         0	         0	         0	
+rule_fire_retract_cnt:          0	       586	       932	        59	      1144	       144	        62	       306	      2072	         0	       270	         0	         0	         0	         0	         0	
+
+Soar Cycle Count:          8
+rete_net_total_execute_clk_cnt:          0	      2826	      2299	      7901	      2624	      7905	      2988	      2109	      5265	     11466	     11738	         0	         0	         0	         0	         0	
+bnode_search_clk_cnt:          0	       320	       192	      1728	       192	      1728	        64	       448	       704	      1344	      1344	         0	         0	         0	         0	         0	
+bnode_work_clk_cnt:          0	      2135	      1281	      7554	      1208	      7554	      2848	      1733	      2840	     11143	     11145	         0	         0	         0	         0	         0	
+rule_fire_retract_cnt:          0	       631	       981	       140	      1381	       144	        62	       306	      2358	         0	       270	         0	         0	         0	         0	         0	
+
+Soar Cycle Count:          9
+rete_net_total_execute_clk_cnt:          0	      3027	      2435	      9024	      2760	      8688	      3213	      2318	      5509	     12505	     12777	         0	         0	         0	         0	         0	
+bnode_search_clk_cnt:          0	       320	       192	      2176	       192	      1920	        64	       512	       704	      1408	      1408	         0	         0	         0	         0	         0	
+bnode_work_clk_cnt:          0	      2272	      1345	      8592	      1281	      8317	      3067	      1934	      2978	     12148	     12150	         0	         0	         0	         0	         0	
+rule_fire_retract_cnt:          0	       690	      1050	       203	      1442	       144	        62	       306	      2459	         0	       270	         0	         0	         0	         0	         0	
+
+Soar Cycle Count:         10
+rete_net_total_execute_clk_cnt:          0	      3223	      2589	      9750	      2888	      9747	      3438	      2461	      5831	     13505	     13777	         0	         0	         0	         0	         0	
+bnode_search_clk_cnt:          0	       320	       192	      2368	       192	      2368	        64	       576	       768	      1472	      1472	         0	         0	         0	         0	         0	
+bnode_work_clk_cnt:          0	      2409	      1418	      9302	      1345	      9302	      3286	      2072	      3187	     13120	     13122	         0	         0	         0	         0	         0	
+rule_fire_retract_cnt:          0	       744	      1129	       203	      1503	       200	        62	       306	      2567	         0	       270	         0	         0	         0	         0	         0	
+
+Soar Cycle Count:         11
+rete_net_total_execute_clk_cnt:          0	      3648	      2914	     10947	      3469	     11094	      3963	      2736	      6613	     16121	     16257	         0	         0	         0	         0	         0	
+bnode_search_clk_cnt:          0	       320	       192	      2560	       192	      2560	        64	       640	       832	      1984	      1984	         0	         0	         0	         0	         0	
+bnode_work_clk_cnt:          0	      2686	      1558	     10463	      1558	     10609	      3797	      2336	      3611	     15539	     15540	         0	         0	         0	         0	         0	
+rule_fire_retract_cnt:          0	       882	      1309	       203	      1864	       200	        62	       306	      2913	       135	       270	         0	         0	         0	         0	         0	
+
+Soar Cycle Count:         12
+rete_net_total_execute_clk_cnt:          0	      3885	      3249	     12003	      3611	     12368	      4338	      3011	      7164	     17517	     17653	         0	         0	         0	         0	         0	
+bnode_search_clk_cnt:          0	       320	       192	      2752	       192	      3008	        64	       704	       896	      2048	      2048	         0	         0	         0	         0	         0	
+bnode_work_clk_cnt:          0	      2826	      1698	     11488	      1622	     11783	      4162	      2600	      3887	     16889	     16890	         0	         0	         0	         0	         0	
+rule_fire_retract_cnt:          0	       974	      1499	       203	      1939	       273	        62	       306	      3180	       135	       270	         0	         0	         0	         0	         0	
+
+Soar Cycle Count:         13
+rete_net_total_execute_clk_cnt:          0	      4070	      3381	     12786	      3754	     13491	      4563	      3220	      7496	     18556	     18692	         0	         0	         0	         0	         0	
+bnode_search_clk_cnt:          0	       320	       192	      2944	       192	      3456	        64	       768	       960	      2112	      2112	         0	         0	         0	         0	         0	
+bnode_work_clk_cnt:          0	      2963	      1771	     12251	      1686	     12821	      4381	      2801	      4096	     17894	     17895	         0	         0	         0	         0	         0	
+rule_fire_retract_cnt:          0	      1017	      1556	       203	      2015	       336	        62	       306	      3298	       135	       270	         0	         0	         0	         0	         0	
+
+Soar Cycle Count:         14
+rete_net_total_execute_clk_cnt:          0	      4257	      3497	     13845	      3905	     14217	      4788	      3363	      7757	     19556	     19692	         0	         0	         0	         0	         0	
+bnode_search_clk_cnt:          0	       320	       192	      3392	       192	      3648	        64	       832	       960	      2176	      2176	         0	         0	         0	         0	         0	
+bnode_work_clk_cnt:          0	      3100	      1835	     13236	      1759	     13531	      4600	      2939	      4236	     18866	     18867	         0	         0	         0	         0	         0	
+rule_fire_retract_cnt:          0	      1062	      1605	       259	      2091	       336	        62	       306	      3414	       135	       270	         0	         0	         0	         0	         0	
+
+Soar Cycle Count:         15
+rete_net_total_execute_clk_cnt:          0	      4442	      3629	     14628	      4048	     15333	      5013	      3572	      8089	     20595	     20731	         0	         0	         0	         0	         0	
+bnode_search_clk_cnt:          0	       320	       192	      3584	       192	      4096	        64	       896	      1024	      2240	      2240	         0	         0	         0	         0	         0	
+bnode_work_clk_cnt:          0	      3237	      1908	     13999	      1823	     14569	      4819	      3140	      4445	     19871	     19872	         0	         0	         0	         0	         0	
+rule_fire_retract_cnt:          0	      1105	      1662	       259	      2167	       392	        62	       306	      3532	       135	       270	         0	         0	         0	         0	         0	
+
+Soar Cycle Count:         16
+rete_net_total_execute_clk_cnt:          0	      4629	      3745	     15687	      4199	     16059	      5238	      3715	      8350	     21595	     21731	         0	         0	         0	         0	         0	
+bnode_search_clk_cnt:          0	       320	       192	      4032	       192	      4288	        64	       960	      1024	      2304	      2304	         0	         0	         0	         0	         0	
+bnode_work_clk_cnt:          0	      3374	      1972	     14984	      1896	     15279	      5038	      3278	      4585	     20843	     20844	         0	         0	         0	         0	         0	
+rule_fire_retract_cnt:          0	      1150	      1711	       315	      2243	       392	        62	       306	      3648	       135	       270	         0	         0	         0	         0	         0	
+
+Soar Cycle Count:         17
+rete_net_total_execute_clk_cnt:          0	      5101	      4308	     17166	      4711	     17388	      5913	      4056	      9716	     24339	     24611	         0	         0	         0	         0	         0	
+bnode_search_clk_cnt:          0	       320	       192	      4224	       192	      4480	        64	      1024	      1152	      2816	      2816	         0	         0	         0	         0	         0	
+bnode_work_clk_cnt:          0	      3651	      2185	     16417	      2036	     16566	      5695	      3605	      5080	     23513	     23515	         0	         0	         0	         0	         0	
+rule_fire_retract_cnt:          0	      1335	      2054	       315	      2610	       392	        62	       306	      4507	       135	       405	         0	         0	         0	         0	         0	
+
+Soar Cycle Count:         18
+rete_net_total_execute_clk_cnt:          0	      5302	      4444	     18382	      4878	     18246	      6213	      4265	     10105	     25603	     25875	         0	         0	         0	         0	         0	
+bnode_search_clk_cnt:          0	       320	       192	      4672	       192	      4672	        64	      1088	      1152	      2880	      2880	         0	         0	         0	         0	         0	
+bnode_work_clk_cnt:          0	      3788	      2249	     17528	      2109	     17402	      5987	      3806	      5220	     24737	     24739	         0	         0	         0	         0	         0	
+rule_fire_retract_cnt:          0	      1394	      2123	       396	      2702	       392	        62	       306	      4751	       135	       405	         0	         0	         0	         0	         0	
+
+Soar Cycle Count:         19
+rete_net_total_execute_clk_cnt:          0	      5506	      4580	     19568	      5167	     19227	      6513	      4540	     10417	     26774	     27046	         0	         0	         0	         0	         0	
+bnode_search_clk_cnt:          0	       320	       192	      5120	       192	      4864	        64	      1152	      1152	      2944	      2944	         0	         0	         0	         0	         0	
+bnode_work_clk_cnt:          0	      3928	      2313	     18629	      2249	     18354	      6279	      4070	      5420	     25868	     25870	         0	         0	         0	         0	         0	
+rule_fire_retract_cnt:          0	      1453	      2192	       456	      2846	       392	        62	       306	      4855	       135	       405	         0	         0	         0	         0	         0	
+
+Soar Cycle Count:         20
+rete_net_total_execute_clk_cnt:          0	      5705	      4737	     20294	      5295	     20289	      6738	      4683	     10742	     27774	     28046	         0	         0	         0	         0	         0	
+bnode_search_clk_cnt:          0	       320	       192	      5312	       192	      5312	        64	      1216	      1216	      3008	      3008	         0	         0	         0	         0	         0	
+bnode_work_clk_cnt:          0	      4068	      2389	     19339	      2313	     19339	      6498	      4208	      5632	     26840	     26842	         0	         0	         0	         0	         0	
+rule_fire_retract_cnt:          0	      1507	      2271	       456	      2907	       451	        62	       306	      4963	       135	       405	         0	         0	         0	         0	         0	
+
+Soar Cycle Count:         21
+rete_net_total_execute_clk_cnt:          0	      5909	      4873	     21410	      5434	     21072	      6963	      4892	     10988	     28813	     29085	         0	         0	         0	         0	         0	
+bnode_search_clk_cnt:          0	       320	       192	      5760	       192	      5504	        64	      1280	      1216	      3072	      3072	         0	         0	         0	         0	         0	
+bnode_work_clk_cnt:          0	      4208	      2453	     20377	      2389	     20102	      6717	      4409	      5769	     27845	     27847	         0	         0	         0	         0	         0	
+rule_fire_retract_cnt:          0	      1566	      2340	       512	      2968	       451	        62	       306	      5067	       135	       405	         0	         0	         0	         0	         0	
+
+Soar Cycle Count:         22
+rete_net_total_execute_clk_cnt:          0	      6108	      5030	     22136	      5562	     22131	      7188	      5035	     11313	     29813	     30085	         0	         0	         0	         0	         0	
+bnode_search_clk_cnt:          0	       320	       192	      5952	       192	      5952	        64	      1344	      1280	      3136	      3136	         0	         0	         0	         0	         0	
+bnode_work_clk_cnt:          0	      4348	      2529	     21087	      2453	     21087	      6936	      4547	      5981	     28817	     28819	         0	         0	         0	         0	         0	
+rule_fire_retract_cnt:          0	      1620	      2419	       512	      3029	       507	        62	       306	      5175	       135	       405	         0	         0	         0	         0	         0	
+
+Soar Cycle Count:         23
+rete_net_total_execute_clk_cnt:          0	      6293	      5162	     22919	      5705	     23247	      7413	      5244	     11645	     30852	     31124	         0	         0	         0	         0	         0	
+bnode_search_clk_cnt:          0	       320	       192	      6144	       192	      6400	        64	      1408	      1344	      3200	      3200	         0	         0	         0	         0	         0	
+bnode_work_clk_cnt:          0	      4485	      2602	     21850	      2517	     22125	      7155	      4748	      6190	     29822	     29824	         0	         0	         0	         0	         0	
+rule_fire_retract_cnt:          0	      1663	      2476	       512	      3105	       563	        62	       306	      5293	       135	       405	         0	         0	         0	         0	         0	
+
+Soar Cycle Count:         24
+rete_net_total_execute_clk_cnt:          0	      6480	      5278	     23978	      5856	     23973	      7638	      5387	     11906	     31852	     32124	         0	         0	         0	         0	         0	
+bnode_search_clk_cnt:          0	       320	       192	      6592	       192	      6592	        64	      1472	      1344	      3264	      3264	         0	         0	         0	         0	         0	
+bnode_work_clk_cnt:          0	      4622	      2666	     22835	      2590	     22835	      7374	      4886	      6330	     30794	     30796	         0	         0	         0	         0	         0	
+rule_fire_retract_cnt:          0	      1708	      2525	       568	      3181	       563	        62	       306	      5409	       135	       405	         0	         0	         0	         0	         0	
+
+Soar Cycle Count:         25
+rete_net_total_execute_clk_cnt:          0	      6952	      5841	     25457	      6368	     25302	      8313	      5728	     13272	     34596	     35004	         0	         0	         0	         0	         0	
+bnode_search_clk_cnt:          0	       320	       192	      6784	       192	      6784	        64	      1536	      1472	      3776	      3776	         0	         0	         0	         0	         0	
+bnode_work_clk_cnt:          0	      4899	      2879	     24268	      2730	     24122	      8031	      5213	      6825	     33464	     33467	         0	         0	         0	         0	         0	
+rule_fire_retract_cnt:          0	      1893	      2868	       568	      3548	       563	        62	       306	      6268	       135	       540	         0	         0	         0	         0	         0	
+
+Soar Cycle Count:         26
+rete_net_total_execute_clk_cnt:          0	      7153	      5977	     26673	      6535	     26160	      8613	      5937	     13661	     35860	     36268	         0	         0	         0	         0	         0	
+bnode_search_clk_cnt:          0	       320	       192	      7232	       192	      6976	        64	      1600	      1472	      3840	      3840	         0	         0	         0	         0	         0	
+bnode_work_clk_cnt:          0	      5036	      2943	     25379	      2803	     24958	      8323	      5414	      6965	     34688	     34691	         0	         0	         0	         0	         0	
+rule_fire_retract_cnt:          0	      1952	      2937	       649	      3640	       563	        62	       306	      6512	       135	       540	         0	         0	         0	         0	         0	
+
+Soar Cycle Count:         27
+rete_net_total_execute_clk_cnt:          0	      7390	      6312	     27729	      6677	     27421	      8988	      6212	     14213	     37256	     37664	         0	         0	         0	         0	         0	
+bnode_search_clk_cnt:          0	       320	       192	      7424	       192	      7424	        64	      1664	      1536	      3904	      3904	         0	         0	         0	         0	         0	
+bnode_work_clk_cnt:          0	      5176	      3083	     26404	      2867	     26132	      8688	      5678	      7241	     36038	     36041	         0	         0	         0	         0	         0	
+rule_fire_retract_cnt:          0	      2044	      3127	       649	      3715	       623	        62	       306	      6780	       135	       540	         0	         0	         0	         0	         0	
+
+Soar Cycle Count:         28
+rete_net_total_execute_clk_cnt:          0	      7575	      6444	     28512	      6820	     28544	      9213	      6421	     14545	     38295	     38703	         0	         0	         0	         0	         0	
+bnode_search_clk_cnt:          0	       320	       192	      7616	       192	      7872	        64	      1728	      1600	      3968	      3968	         0	         0	         0	         0	         0	
+bnode_work_clk_cnt:          0	      5313	      3156	     27167	      2931	     27170	      8907	      5879	      7450	     37043	     37046	         0	         0	         0	         0	         0	
+rule_fire_retract_cnt:          0	      2087	      3184	       649	      3791	       686	        62	       306	      6898	       135	       540	         0	         0	         0	         0	         0	
+
+Soar Cycle Count:         29
+rete_net_total_execute_clk_cnt:          0	      7762	      6560	     29571	      6971	     29270	      9438	      6564	     14806	     39295	     39703	         0	         0	         0	         0	         0	
+bnode_search_clk_cnt:          0	       320	       192	      8064	       192	      8064	        64	      1792	      1600	      4032	      4032	         0	         0	         0	         0	         0	
+bnode_work_clk_cnt:          0	      5450	      3220	     28152	      3004	     27880	      9126	      6017	      7590	     38015	     38018	         0	         0	         0	         0	         0	
+rule_fire_retract_cnt:          0	      2132	      3233	       705	      3867	       686	        62	       306	      7014	       135	       540	         0	         0	         0	         0	         0	
+
+Soar Cycle Count:         30
+rete_net_total_execute_clk_cnt:          0	      7947	      6692	     30354	      7114	     30386	      9663	      6773	     15138	     40334	     40742	         0	         0	         0	         0	         0	
+bnode_search_clk_cnt:          0	       320	       192	      8256	       192	      8512	        64	      1856	      1664	      4096	      4096	         0	         0	         0	         0	         0	
+bnode_work_clk_cnt:          0	      5587	      3293	     28915	      3068	     28918	      9345	      6218	      7799	     39020	     39023	         0	         0	         0	         0	         0	
+rule_fire_retract_cnt:          0	      2175	      3290	       705	      3943	       742	        62	       306	      7132	       135	       540	         0	         0	         0	         0	         0	
+
+Soar Cycle Count:         31
+rete_net_total_execute_clk_cnt:          0	      8137	      6808	     31413	      7284	     31112	      9888	      6916	     15394	     41334	     41742	         0	         0	         0	         0	         0	
+bnode_search_clk_cnt:          0	       320	       192	      8704	       192	      8704	        64	      1920	      1664	      4160	      4160	         0	         0	         0	         0	         0	
+bnode_work_clk_cnt:          0	      5727	      3357	     29900	      3144	     29628	      9564	      6356	      7936	     39992	     39995	         0	         0	         0	         0	         0	
+rule_fire_retract_cnt:          0	      2220	      3339	       761	      4035	       742	        62	       306	      7246	       135	       540	         0	         0	         0	         0	         0	
+
+Soar Cycle Count:         32
+rete_net_total_execute_clk_cnt:          0	      8562	      7133	     32610	      7865	     32459	     10413	      7191	     16176	     43950	     44222	         0	         0	         0	         0	         0	
+bnode_search_clk_cnt:          0	       320	       192	      8896	       192	      8896	        64	      1984	      1728	      4672	      4672	         0	         0	         0	         0	         0	
+bnode_work_clk_cnt:          0	      6004	      3497	     31061	      3357	     30935	     10075	      6620	      8360	     42411	     42413	         0	         0	         0	         0	         0	
+rule_fire_retract_cnt:          0	      2358	      3519	       761	      4396	       742	        62	       306	      7592	       270	       540	         0	         0	         0	         0	         0	
+
+Soar Cycle Count:         33
+rete_net_total_execute_clk_cnt:          0	      8766	      7269	     33809	      8154	     33440	     10713	      7466	     16488	     45121	     45393	         0	         0	         0	         0	         0	
+bnode_search_clk_cnt:          0	       320	       192	      9344	       192	      9088	        64	      2048	      1728	      4736	      4736	         0	         0	         0	         0	         0	
+bnode_work_clk_cnt:          0	      6144	      3561	     32162	      3497	     31887	     10367	      6884	      8560	     43542	     43544	         0	         0	         0	         0	         0	
+rule_fire_retract_cnt:          0	      2417	      3588	       834	      4540	       742	        62	       306	      7696	       270	       540	         0	         0	         0	         0	         0	
+
+Soar Cycle Count:         34
+rete_net_total_execute_clk_cnt:          0	      8962	      7423	     34535	      8282	     34502	     10938	      7609	     16810	     46121	     46393	         0	         0	         0	         0	         0	
+bnode_search_clk_cnt:          0	       320	       192	      9536	       192	      9536	        64	      2112	      1792	      4800	      4800	         0	         0	         0	         0	         0	
+bnode_work_clk_cnt:          0	      6281	      3634	     32872	      3561	     32872	     10586	      7022	      8769	     44514	     44516	         0	         0	         0	         0	         0	
+rule_fire_retract_cnt:          0	      2471	      3667	       834	      4601	       801	        62	       306	      7804	       270	       540	         0	         0	         0	         0	         0	
+
+Soar Cycle Count:         35
+rete_net_total_execute_clk_cnt:          0	      9150	      7558	     35318	      8443	     35618	     11163	      7818	     17141	     47160	     47432	         0	         0	         0	         0	         0	
+bnode_search_clk_cnt:          0	       320	       192	      9728	       192	      9984	        64	      2176	      1856	      4864	      4864	         0	         0	         0	         0	         0	
+bnode_work_clk_cnt:          0	      6421	      3710	     33635	      3625	     33910	     10805	      7223	      8981	     45519	     45521	         0	         0	         0	         0	         0	
+rule_fire_retract_cnt:          0	      2514	      3724	       834	      4695	       857	        62	       306	      7918	       270	       540	         0	         0	         0	         0	         0	
+
+Soar Cycle Count:         36
+rete_net_total_execute_clk_cnt:          0	      9337	      7674	     36377	      8594	     36344	     11388	      7961	     17402	     48160	     48432	         0	         0	         0	         0	         0	
+bnode_search_clk_cnt:          0	       320	       192	     10176	       192	     10176	        64	      2240	      1856	      4928	      4928	         0	         0	         0	         0	         0	
+bnode_work_clk_cnt:          0	      6558	      3774	     34620	      3698	     34620	     11024	      7361	      9121	     46491	     46493	         0	         0	         0	         0	         0	
+rule_fire_retract_cnt:          0	      2559	      3773	       890	      4771	       857	        62	       306	      8034	       270	       540	         0	         0	         0	         0	         0	
+
+Soar Cycle Count:         37
+rete_net_total_execute_clk_cnt:          0	      9541	      7810	     37493	      8733	     37127	     11613	      8170	     17648	     49199	     49471	         0	         0	         0	         0	         0	
+bnode_search_clk_cnt:          0	       320	       192	     10624	       192	     10368	        64	      2304	      1856	      4992	      4992	         0	         0	         0	         0	         0	
+bnode_work_clk_cnt:          0	      6698	      3838	     35658	      3774	     35383	     11243	      7562	      9258	     47496	     47498	         0	         0	         0	         0	         0	
+rule_fire_retract_cnt:          0	      2618	      3842	       946	      4832	       857	        62	       306	      8138	       270	       540	         0	         0	         0	         0	         0	
+
+Soar Cycle Count:         38
+rete_net_total_execute_clk_cnt:          0	      9740	      7967	     38219	      8861	     38186	     11838	      8313	     17973	     50199	     50471	         0	         0	         0	         0	         0	
+bnode_search_clk_cnt:          0	       320	       192	     10816	       192	     10816	        64	      2368	      1920	      5056	      5056	         0	         0	         0	         0	         0	
+bnode_work_clk_cnt:          0	      6838	      3914	     36368	      3838	     36368	     11462	      7700	      9470	     48468	     48470	         0	         0	         0	         0	         0	
+rule_fire_retract_cnt:          0	      2672	      3921	       946	      4893	       913	        62	       306	      8246	       270	       540	         0	         0	         0	         0	         0	
+
+Soar Cycle Count:         39
+rete_net_total_execute_clk_cnt:          0	      9925	      8099	     39002	      9004	     39302	     12063	      8522	     18305	     51238	     51510	         0	         0	         0	         0	         0	
+bnode_search_clk_cnt:          0	       320	       192	     11008	       192	     11264	        64	      2432	      1984	      5120	      5120	         0	         0	         0	         0	         0	
+bnode_work_clk_cnt:          0	      6975	      3987	     37131	      3902	     37406	     11681	      7901	      9679	     49473	     49475	         0	         0	         0	         0	         0	
+rule_fire_retract_cnt:          0	      2715	      3978	       946	      4969	       969	        62	       306	      8364	       270	       540	         0	         0	         0	         0	         0	
+
+Soar Cycle Count:         40
+rete_net_total_execute_clk_cnt:          0	     10112	      8215	     40061	      9155	     40028	     12288	      8665	     18566	     52238	     52510	         0	         0	         0	         0	         0	
+bnode_search_clk_cnt:          0	       320	       192	     11456	       192	     11456	        64	      2496	      1984	      5184	      5184	         0	         0	         0	         0	         0	
+bnode_work_clk_cnt:          0	      7112	      4051	     38116	      3975	     38116	     11900	      8039	      9819	     50445	     50447	         0	         0	         0	         0	         0	
+rule_fire_retract_cnt:          0	      2760	      4027	      1002	      5045	       969	        62	       306	      8480	       270	       540	         0	         0	         0	         0	         0	
+
+Soar Cycle Count:         41
+rete_net_total_execute_clk_cnt:          0	     10316	      8351	     41177	      9294	     40811	     12513	      8874	     18812	     53277	     53549	         0	         0	         0	         0	         0	
+bnode_search_clk_cnt:          0	       320	       192	     11904	       192	     11648	        64	      2560	      1984	      5248	      5248	         0	         0	         0	         0	         0	
+bnode_work_clk_cnt:          0	      7252	      4115	     39154	      4051	     38879	     12119	      8240	      9956	     51450	     51452	         0	         0	         0	         0	         0	
+rule_fire_retract_cnt:          0	      2819	      4096	      1058	      5106	       969	        62	       306	      8584	       270	       540	         0	         0	         0	         0	         0	
+
+Soar Cycle Count:         42
+rete_net_total_execute_clk_cnt:          0	     10515	      8508	     41903	      9422	     41870	     12738	      9017	     19137	     54277	     54549	         0	         0	         0	         0	         0	
+bnode_search_clk_cnt:          0	       320	       192	     12096	       192	     12096	        64	      2624	      2048	      5312	      5312	         0	         0	         0	         0	         0	
+bnode_work_clk_cnt:          0	      7392	      4191	     39864	      4115	     39864	     12338	      8378	     10168	     52422	     52424	         0	         0	         0	         0	         0	
+rule_fire_retract_cnt:          0	      2873	      4175	      1058	      5167	      1025	        62	       306	      8692	       270	       540	         0	         0	         0	         0	         0	
+
+Soar Cycle Count:         43
+rete_net_total_execute_clk_cnt:          0	     10700	      8640	     42686	      9565	     42986	     12963	      9226	     19469	     55316	     55588	         0	         0	         0	         0	         0	
+bnode_search_clk_cnt:          0	       320	       192	     12288	       192	     12544	        64	      2688	      2112	      5376	      5376	         0	         0	         0	         0	         0	
+bnode_work_clk_cnt:          0	      7529	      4264	     40627	      4179	     40902	     12557	      8579	     10377	     53427	     53429	         0	         0	         0	         0	         0	
+rule_fire_retract_cnt:          0	      2916	      4232	      1058	      5243	      1081	        62	       306	      8810	       270	       540	         0	         0	         0	         0	         0	
+
+Soar Cycle Count:         44
+rete_net_total_execute_clk_cnt:          0	     10887	      8756	     43745	      9716	     43712	     13188	      9369	     19730	     56316	     56588	         0	         0	         0	         0	         0	
+bnode_search_clk_cnt:          0	       320	       192	     12736	       192	     12736	        64	      2752	      2112	      5440	      5440	         0	         0	         0	         0	         0	
+bnode_work_clk_cnt:          0	      7666	      4328	     41612	      4252	     41612	     12776	      8717	     10517	     54399	     54401	         0	         0	         0	         0	         0	
+rule_fire_retract_cnt:          0	      2961	      4281	      1114	      5319	      1081	        62	       306	      8926	       270	       540	         0	         0	         0	         0	         0	
+
+Soar Cycle Count:         45
+rete_net_total_execute_clk_cnt:          0	     11072	      8888	     44528	      9859	     44828	     13413	      9578	     20062	     57355	     57627	         0	         0	         0	         0	         0	
+bnode_search_clk_cnt:          0	       320	       192	     12928	       192	     13184	        64	      2816	      2176	      5504	      5504	         0	         0	         0	         0	         0	
+bnode_work_clk_cnt:          0	      7803	      4401	     42375	      4316	     42650	     12995	      8918	     10726	     55404	     55406	         0	         0	         0	         0	         0	
+rule_fire_retract_cnt:          0	      3004	      4338	      1114	      5395	      1137	        62	       306	      9044	       270	       540	         0	         0	         0	         0	         0	
+
+Soar Cycle Count:         46
+rete_net_total_execute_clk_cnt:          0	     11262	      9004	     45587	     10029	     45554	     13638	      9721	     20318	     58355	     58627	         0	         0	         0	         0	         0	
+bnode_search_clk_cnt:          0	       320	       192	     13376	       192	     13376	        64	      2880	      2176	      5568	      5568	         0	         0	         0	         0	         0	
+bnode_work_clk_cnt:          0	      7943	      4465	     43360	      4392	     43360	     13214	      9056	     10863	     56376	     56378	         0	         0	         0	         0	         0	
+rule_fire_retract_cnt:          0	      3049	      4387	      1170	      5487	      1137	        62	       306	      9158	       270	       540	         0	         0	         0	         0	         0	
+
+Soar Cycle Count:         47
+rete_net_total_execute_clk_cnt:          0	     11463	      9140	     46703	     10165	     46337	     13863	      9930	     20564	     59394	     59666	         0	         0	         0	         0	         0	
+bnode_search_clk_cnt:          0	       320	       192	     13824	       192	     13568	        64	      2944	      2176	      5632	      5632	         0	         0	         0	         0	         0	
+bnode_work_clk_cnt:          0	      8080	      4529	     44398	      4465	     44123	     13433	      9257	     11000	     57381	     57383	         0	         0	         0	         0	         0	
+rule_fire_retract_cnt:          0	      3108	      4456	      1226	      5548	      1137	        62	       306	      9262	       270	       540	         0	         0	         0	         0	         0	
+
+Soar Cycle Count:         48
+rete_net_total_execute_clk_cnt:          0	     11659	      9294	     47429	     10293	     47396	     14088	     10073	     20886	     60394	     60666	         0	         0	         0	         0	         0	
+bnode_search_clk_cnt:          0	       320	       192	     14016	       192	     14016	        64	      3008	      2240	      5696	      5696	         0	         0	         0	         0	         0	
+bnode_work_clk_cnt:          0	      8217	      4602	     45108	      4529	     45108	     13652	      9395	     11209	     58353	     58355	         0	         0	         0	         0	         0	
+rule_fire_retract_cnt:          0	      3162	      4535	      1226	      5609	      1193	        62	       306	      9370	       270	       540	         0	         0	         0	         0	         0	
+
+Soar Cycle Count:         49
+rete_net_total_execute_clk_cnt:          0	     11860	      9430	     48545	     10429	     48179	     14313	     10282	     21132	     61433	     61705	         0	         0	         0	         0	         0	
+bnode_search_clk_cnt:          0	       320	       192	     14464	       192	     14208	        64	      3072	      2240	      5760	      5760	         0	         0	         0	         0	         0	
+bnode_work_clk_cnt:          0	      8354	      4666	     46146	      4602	     45871	     13871	      9596	     11346	     59358	     59360	         0	         0	         0	         0	         0	
+rule_fire_retract_cnt:          0	      3221	      4604	      1282	      5670	      1193	        62	       306	      9474	       270	       540	         0	         0	         0	         0	         0	
+
+Soar Cycle Count:         50
+rete_net_total_execute_clk_cnt:          0	     12056	      9584	     49271	     10557	     49238	     14538	     10425	     21454	     62433	     62705	         0	         0	         0	         0	         0	
+bnode_search_clk_cnt:          0	       320	       192	     14656	       192	     14656	        64	      3136	      2304	      5824	      5824	         0	         0	         0	         0	         0	
+bnode_work_clk_cnt:          0	      8491	      4739	     46856	      4666	     46856	     14090	      9734	     11555	     60330	     60332	         0	         0	         0	         0	         0	
+rule_fire_retract_cnt:          0	      3275	      4683	      1282	      5731	      1249	        62	       306	      9582	       270	       540	         0	         0	         0	         0	         0	
+
+Soar Cycle Count:         51
+rete_net_total_execute_clk_cnt:          0	     12481	      9909	     49836	     11138	     50169	     15063	     10567	     22236	     64076	     64212	         0	         0	         0	         0	         0	
+bnode_search_clk_cnt:          0	       320	       192	     14848	       192	     14848	        64	      3200	      2368	      6336	      6336	         0	         0	         0	         0	         0	
+bnode_work_clk_cnt:          0	      8768	      4879	     47408	      4879	     47763	     14601	      9871	     11979	     61806	     61807	         0	         0	         0	         0	         0	
+rule_fire_retract_cnt:          0	      3413	      4863	      1282	      6092	      1249	        62	       306	      9928	       405	       540	         0	         0	         0	         0	         0	
+
